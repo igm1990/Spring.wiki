@@ -1,6 +1,6 @@
 Para simplificar la creación de proyectos usamos la siguiente web:
 
-[start.spring.io](https://start.spring.io)
+[Spring Initializr](https://start.spring.io)
 
 En el formulario que saldrá seleccionamos:
 - Tipo de proyecto: maven o gradle.
