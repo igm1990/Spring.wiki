@@ -1,1 +1,1 @@
-!Bienvenido a la wiki de este proyecto!
+¡Bienvenido a la wiki de este proyecto!
