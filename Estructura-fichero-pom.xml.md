@@ -15,7 +15,7 @@ Propiedades de nuestra aplicación.
 ***
 # dependencies
 Librerías necesarias que nuestra aplicación necesita para funcionar.
-
+***
 # build
 ## plugins
 Funcionalidades que añadimos a Maven para que nos ayude en la gestión de nuestra aplicación.
