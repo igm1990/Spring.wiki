@@ -1,7 +1,11 @@
 Para simplificar la creación de proyectos usamos la siguiente web:
-start.spring.io
-En el seleccionamos
-- Tipo de proyecto
-- Versión de Spring Boot
-- Group: nombre de la empresa
-- Artifact:
+
+[start.spring.io](https://start.spring.io)
+
+En el formulario que saldrá seleccionamos:
+- Tipo de proyecto: maven o gradle.
+- With: lenguaje de programación (Java, Kotlin o Groovy).
+- Versión de Spring Boot.
+- Group: nombre de la empresa.
+- Artifact: nombre del proyecto.
+- Seleccionamos las dependencias iniciales que necesitemos.
