@@ -5,7 +5,8 @@
 ## Diferencia entre ellos
 El archivo application.yml siguen una estructura en forma de árbol.
 
-![Comparación de archivos de configuración de Spring](https://1drv.ms/i/s!AvLLdJDhCQaTk6I8Y6iDaUFiiwRjmg)
+![Comparación de archivos de configuración de Spring](https://image.ibb.co/duSK8b/diferencias_configuracion_spring.png)
+
 
 ***
 
