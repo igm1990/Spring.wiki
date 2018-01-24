@@ -7,5 +7,6 @@
 5. [Estructura fichero pom.xml](https://github.com/igm1990/Spring/wiki/Estructura-fichero-pom.xml)
 6. [Estructura de un proyecto Spring](https://github.com/igm1990/Spring/wiki/Estructura-de-un-proyecto-Spring)
 7. [Configuración de Spring](https://github.com/igm1990/Spring/wiki/Configuraci%C3%B3n-de-Spring-Boot)
+8. [Etiquetas](https://github.com/igm1990/Spring/wiki/Etiquetas)
 # Anexos
 - [Páginas Web](https://github.com/igm1990/Spring/wiki/Paginas-Web)
