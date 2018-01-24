@@ -1,2 +1,2 @@
-@Controller
-@GetMapping("/")
+- @GetMapping("/"): indica que vista devolverá el método.
+- @RequestMapping(path = "/", method = RequestMethod.POST): devuelve una vista y además indica el método de enviar los parámetros de los formularios.
