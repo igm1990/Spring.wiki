@@ -6,6 +6,7 @@
   * method -> indica el método de enviar los parámetros de los formularios.
     * POST
     * GET
-- @GetMapping("/"): indica que vista devolverá el método.
+- @GetMapping("/"): Devuelve una vista con el path indicado, por defecto con método GET.
+- @PostMapping("/"): Devuelve una vista con el path indicado, por defecto con método POST.
 
 Nota: Si ponemos estas etiquetas al principio de la clase añade el mismo path a todos los métodos.
