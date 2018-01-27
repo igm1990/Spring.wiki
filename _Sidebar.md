@@ -8,5 +8,7 @@
 6. [Estructura de un proyecto Spring](https://github.com/igm1990/Spring/wiki/Estructura-de-un-proyecto-Spring)
 7. [Configuración de Spring](https://github.com/igm1990/Spring/wiki/Configuraci%C3%B3n-de-Spring-Boot)
 8. [Etiquetas](https://github.com/igm1990/Spring/wiki/Etiquetas)
+# Controladores
+9. [Formas de devolver una vista](https://github.com/igm1990/Spring/wiki/Formas-de-devolver-una-vista)
 # Anexos
 - [Páginas Web](https://github.com/igm1990/Spring/wiki/Paginas-Web)
