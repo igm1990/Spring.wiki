@@ -8,4 +8,4 @@
     * GET
 - @GetMapping("/"): indica que vista devolverá el método.
 
-Nota: Si ponemos estas notas al principio de la clase añade el mismo path a todos los métodos.
+Nota: Si ponemos estas etiquetas al principio de la clase añade el mismo path a todos los métodos.
