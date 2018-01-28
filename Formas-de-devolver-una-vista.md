@@ -1,2 +1,2 @@
-- String:
-- ModelAndView:
+- String: retorna unicamente la vista.
+- ModelAndView: retorna el model de la vista y la vista.
