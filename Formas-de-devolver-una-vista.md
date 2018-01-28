@@ -1,2 +1,6 @@
-- String: retorna unicamente la vista.
-- ModelAndView: retorna el model de la vista y la vista.
+- String: 
+  - Retorna unicamente la vista.
+  - Mejor usar esta forma cuando no tenemos que modificar la vista, ya que si no tendremos que crear un objeto de la clase `Model`.
+- ModelAndView: 
+   - Retorna el modelo de la vista y la vista.
+   - Para modificar la vista solo tenemos que añadir objetos al objeto `ModelAndView`
