@@ -1,4 +1,4 @@
-Para simplificar la creación de proyectos usamos la siguiente web:
+Para simplificar la creación de proyectos podemos usar la siguiente web:
 
 [Spring Initializr](https://start.spring.io)
 
@@ -9,3 +9,5 @@ En el formulario que saldrá seleccionamos:
 - Group: nombre de la empresa.
 - Artifact: nombre del proyecto.
 - Seleccionamos las dependencias iniciales que necesitemos.
+
+También podemos crearlos de la misma manera desde Spring Tool Suit o IntelliJ IDEA.
