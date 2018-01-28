@@ -10,5 +10,6 @@
 8. [Etiquetas](https://github.com/igm1990/Spring/wiki/Etiquetas)
 # Controladores
 9. [Formas de devolver una vista](https://github.com/igm1990/Spring/wiki/Formas-de-devolver-una-vista)
+10. [Variables en vistas](https://github.com/igm1990/Spring/wiki/Variables-Thymeleaf)
 # Anexos
 - [Páginas Web](https://github.com/igm1990/Spring/wiki/Paginas-Web)
