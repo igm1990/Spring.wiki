@@ -2,7 +2,7 @@
 Donde se almacenarán todos los beans.
 ***
 # src/main/java
-Están todas las clases que programemos. En el diferenciaremos todas la capas de la aplicación que conocemos.
+Están todas las clases que programemos. En el diferenciaremos todas las capas de la aplicación que conocemos.
 ***
 # src/main/resources
 En él se almacenan todos los recursos estaticos de la aplicación.
